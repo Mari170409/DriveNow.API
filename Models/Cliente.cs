@@ -1,0 +1,14 @@
+﻿using DriveNow.API.ValidacaoCpf;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
+
+namespace DriveNow.API.Models
+{
+    public class Cliente
+    {
+        public int Id { get; set; }
+        [Required] public string Nome { get; set; }
+        [Required, DataType(DataType.EmailAddress)] public string Email { get; set; }
+        [Cpf] public string Cpf { get; set; }
+    }
+}
